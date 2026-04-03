@@ -1,0 +1,24 @@
+.package-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.package-table th,
+.package-table td {
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.package-table thead {
+    color: #919eab;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.package-table tbody tr:hover {
+    background-color: #252525;
+}
